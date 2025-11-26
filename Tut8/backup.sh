@@ -1,3 +1,4 @@
+#!/bin/bash # D1: Added inital comment
 #!/bin/bash
 #Comment
 SRC="$1"
